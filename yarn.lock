@@ -1460,8 +1460,8 @@ asynckit@^0.4.0:
   resolved "https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz"
 
 ava@^8.0.0:
-  version "8.4.0"
-  resolved "https://registry.yarnpkg.com/ava/-/ava-8.4.0.tgz#c5aa69816f6944746cccafbd2bc0db96ca8d1063"
+  version "8.5.0"
+  resolved "https://registry.yarnpkg.com/ava/-/ava-8.5.0.tgz#b6c984f8c1883511f368938a5b558eeda92f340c"
   dependencies:
     "@vercel/nft" "^1.11.0"
     acorn "^8.19.0"
