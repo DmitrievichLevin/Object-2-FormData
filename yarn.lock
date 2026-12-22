@@ -30,13 +30,6 @@
   version "3.0.2"
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
 
-"@babel/code-frame@^7.22.13":
-  version "7.22.13"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.22.13.tgz#e3c1c099402598483b7a8c46a721d1038803755e"
-  dependencies:
-    "@babel/highlight" "^7.22.13"
-    chalk "^2.4.2"
-
 "@babel/code-frame@^7.26.2":
   version "7.27.1"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.27.1.tgz#200f715e66d52a23b221a9435534a91cc13ad5be"
@@ -45,21 +38,9 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
-"@babel/helper-validator-identifier@^7.22.20":
-  version "7.22.20"
-  resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.22.20.tgz#c4ae002c61d2879e724581d96665583dbc1dc0e0"
-
 "@babel/helper-validator-identifier@^7.27.1":
   version "7.28.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz#010b6938fab7cb7df74aa2bbc06aa503b8fe5fb4"
-
-"@babel/highlight@^7.22.13":
-  version "7.22.20"
-  resolved "https://registry.yarnpkg.com/@babel/highlight/-/highlight-7.22.20.tgz#4ca92b71d80554b01427815e06f2df965b9c1f54"
-  dependencies:
-    "@babel/helper-validator-identifier" "^7.22.20"
-    chalk "^2.4.2"
-    js-tokens "^4.0.0"
 
 "@cacheable/memory@^2.2.0":
   version "2.2.0"
@@ -645,11 +626,15 @@
   version "26.0.0"
   resolved "https://registry.yarnpkg.com/@octokit/openapi-types/-/openapi-types-26.0.0.tgz#a528b560dbc4f02040dc08d19575498d57fff19d"
 
-"@octokit/plugin-paginate-rest@^13.0.0":
-  version "13.2.0"
-  resolved "https://registry.yarnpkg.com/@octokit/plugin-paginate-rest/-/plugin-paginate-rest-13.2.0.tgz#d051d4c4c5fdc802be63530853993360e4314dd4"
+"@octokit/openapi-types@^29.0.1":
+  version "29.0.1"
+  resolved "https://registry.yarnpkg.com/@octokit/openapi-types/-/openapi-types-29.0.1.tgz#05895cc8ae328058e7af75b608c4c97f0bc1bc00"
+
+"@octokit/plugin-paginate-rest@^16.0.0":
+  version "16.0.0"
+  resolved "https://registry.yarnpkg.com/@octokit/plugin-paginate-rest/-/plugin-paginate-rest-16.0.0.tgz#ea8c31f5de041b5ea1828b23e46046a2be99ac03"
   dependencies:
-    "@octokit/types" "^15.0.0"
+    "@octokit/types" "^18.0.0"
 
 "@octokit/plugin-retry@^8.0.0":
   version "8.0.2"
@@ -687,6 +672,12 @@
   resolved "https://registry.yarnpkg.com/@octokit/types/-/types-15.0.0.tgz#6afe9b012115284ded9bf779e90d04081e0eadd3"
   dependencies:
     "@octokit/openapi-types" "^26.0.0"
+
+"@octokit/types@^18.0.0":
+  version "18.0.0"
+  resolved "https://registry.yarnpkg.com/@octokit/types/-/types-18.0.0.tgz#763eeebafb488d8ea8a8322eafb2d9b1885d2844"
+  dependencies:
+    "@octokit/openapi-types" "^29.0.1"
 
 "@pkgr/core@^0.3.6":
   version "0.3.6"
@@ -726,9 +717,9 @@
   version "0.4.1"
   resolved "https://registry.yarnpkg.com/@sec-ant/readable-stream/-/readable-stream-0.4.1.tgz#60de891bb126abfdc5410fdc6166aca065f10a0c"
 
-"@semantic-release/commit-analyzer@^14.0.0-beta.4":
-  version "14.0.0-beta.4"
-  resolved "https://registry.yarnpkg.com/@semantic-release/commit-analyzer/-/commit-analyzer-14.0.0-beta.4.tgz#ba1b7d62d0b863e7047de0a7277ae76b1fabcb2d"
+"@semantic-release/commit-analyzer@^14.0.0", "@semantic-release/commit-analyzer@^14.0.0-beta.4":
+  version "14.0.0"
+  resolved "https://registry.yarnpkg.com/@semantic-release/commit-analyzer/-/commit-analyzer-14.0.0.tgz#d974fff5b75ac1da2f9c813c668ccc85582ce369"
   dependencies:
     conventional-changelog-angular "^9.0.0"
     conventional-changelog-conventionalcommits "^10.0.0"
@@ -739,9 +730,9 @@
     lodash-es "^4.17.21"
     micromatch "^4.0.2"
 
-"@semantic-release/core@^1.0.0-beta.13":
-  version "1.0.0-beta.13"
-  resolved "https://registry.yarnpkg.com/@semantic-release/core/-/core-1.0.0-beta.13.tgz#0259c8af1c393e3fff44a2c91dc402935027f0f2"
+"@semantic-release/core@^1.0.0":
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/@semantic-release/core/-/core-1.0.0.tgz#70d981f2ffeedfd633f51043c64018009176d674"
   dependencies:
     "@semantic-release/commit-analyzer" "^14.0.0-beta.4"
     "@semantic-release/error" "^4.0.0"
@@ -754,7 +745,7 @@
     get-stream "^6.0.0"
     git-log-parser "^1.2.0"
     hook-std "^4.0.0"
-    hosted-git-info "^9.0.0"
+    hosted-git-info "^10.0.0"
     import-from-esm "^2.0.0"
     lodash-es "^4.17.21"
     micromatch "^4.0.2"
@@ -769,36 +760,37 @@
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/@semantic-release/error/-/error-4.0.0.tgz#692810288239637f74396976a9340fbc0aa9f6f9"
 
-"@semantic-release/github@^12.0.0":
-  version "12.0.0"
-  resolved "https://registry.yarnpkg.com/@semantic-release/github/-/github-12.0.0.tgz#b852703f96cbf9610e056a736c339516c8c27b30"
+"@semantic-release/github@^13.0.0":
+  version "13.0.2"
+  resolved "https://registry.yarnpkg.com/@semantic-release/github/-/github-13.0.2.tgz#a1ad4e7e77f382569600d579c2af683adcbe5b9b"
   dependencies:
     "@octokit/core" "^7.0.0"
-    "@octokit/plugin-paginate-rest" "^13.0.0"
+    "@octokit/plugin-paginate-rest" "^16.0.0"
     "@octokit/plugin-retry" "^8.0.0"
     "@octokit/plugin-throttling" "^11.0.0"
     "@semantic-release/error" "^4.0.0"
     aggregate-error "^5.0.0"
     debug "^4.3.4"
     dir-glob "^3.0.1"
-    http-proxy-agent "^7.0.0"
-    https-proxy-agent "^7.0.0"
+    http-proxy-agent "^9.0.0"
+    https-proxy-agent "^9.0.0"
     issue-parser "^7.0.0"
     lodash-es "^4.17.21"
     mime "^4.0.0"
     p-filter "^4.0.0"
     tinyglobby "^0.2.14"
+    undici "^8.0.0"
     url-join "^5.0.0"
 
-"@semantic-release/npm@^14.0.0-beta.2":
-  version "14.0.0-beta.2"
-  resolved "https://registry.yarnpkg.com/@semantic-release/npm/-/npm-14.0.0-beta.2.tgz#3f667b08fa219863b21a2063954b77afa751417c"
+"@semantic-release/npm@^14.0.0":
+  version "14.0.1"
+  resolved "https://registry.yarnpkg.com/@semantic-release/npm/-/npm-14.0.1.tgz#21ac9d277e57132789b5269e773422b3eedb7227"
   dependencies:
     "@actions/core" "^3.0.0"
     "@semantic-release/error" "^4.0.0"
     aggregate-error "^5.0.0"
     env-ci "^11.2.0"
-    execa "^9.0.0"
+    execa "^10.0.0"
     fs-extra "^11.0.0"
     lodash-es "^4.17.21"
     nerf-dart "^1.0.0"
@@ -810,9 +802,9 @@
     semver "^7.1.2"
     tempy "^3.0.0"
 
-"@semantic-release/release-notes-generator@^15.0.0-beta.3":
-  version "15.0.0-beta.3"
-  resolved "https://registry.yarnpkg.com/@semantic-release/release-notes-generator/-/release-notes-generator-15.0.0-beta.3.tgz#6f8fe5546d0632386d3dec90c41cbbc401c3264e"
+"@semantic-release/release-notes-generator@^15.0.0":
+  version "15.0.1"
+  resolved "https://registry.yarnpkg.com/@semantic-release/release-notes-generator/-/release-notes-generator-15.0.1.tgz#f4cfb013f17df173553f667510c865680f29a1d9"
   dependencies:
     conventional-changelog-angular "^9.0.0"
     conventional-changelog-conventionalcommits "^10.0.0"
@@ -822,7 +814,7 @@
     debug "^4.0.0"
     import-from-esm "^2.0.0"
     lodash-es "^4.17.21"
-    read-package-up "^11.0.0"
+    read-package-up "^12.0.0"
 
 "@sigstore/bundle@^5.0.1":
   version "5.0.1"
@@ -1007,10 +999,6 @@
   resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.2.tgz#11bfb8e00bafe728d2113e474a7637becc9ab279"
   dependencies:
     undici-types "~8.9.0"
-
-"@types/normalize-package-data@^2.4.3":
-  version "2.4.3"
-  resolved "https://registry.yarnpkg.com/@types/normalize-package-data/-/normalize-package-data-2.4.3.tgz#291c243e4b94dbfbc0c0ee26b7666f1d5c030e2c"
 
 "@types/normalize-package-data@^2.4.4":
   version "2.4.4"
@@ -1331,12 +1319,6 @@ agent-base@9.0.0, agent-base@^9.0.0:
   version "9.0.0"
   resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-9.0.0.tgz#ec9efb08314e1e75b0852d74aabf9a387f99834e"
 
-agent-base@^7.0.2, agent-base@^7.1.0:
-  version "7.1.0"
-  resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-7.1.0.tgz#536802b76bc0b34aa50195eb2442276d613e3434"
-  dependencies:
-    debug "^4.3.4"
-
 agent-base@^7.1.2:
   version "7.1.3"
   resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-7.1.3.tgz#29435eb821bc4194633a5b89e5bc4703bafc25a1"
@@ -1644,7 +1626,7 @@ ccount@^2.0.0:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/ccount/-/ccount-2.0.1.tgz#17a3bf82302e0870d6da43a01311a8bc02a3ecf5"
 
-chalk@^2.3.2, chalk@^2.4.2:
+chalk@^2.3.2:
   version "2.4.2"
   resolved "https://registry.npmjs.org/chalk/-/chalk-2.4.2.tgz"
   dependencies:
@@ -2470,7 +2452,7 @@ execa@^8.0.0:
     signal-exit "^4.1.0"
     strip-final-newline "^3.0.0"
 
-execa@^9.0.0, execa@^9.6.0:
+execa@^9.6.0:
   version "9.6.1"
   resolved "https://registry.yarnpkg.com/execa/-/execa-9.6.1.tgz#5b90acedc6bdc0fa9b9a6ddf8f9cbb0c75a7c471"
   dependencies:
@@ -2654,10 +2636,6 @@ fs-minipass@^3.0.3:
   dependencies:
     minipass "^7.0.3"
 
-function-bind@^1.1.1:
-  version "1.1.1"
-  resolved "https://registry.npmjs.org/function-bind/-/function-bind-1.1.1.tgz"
-
 function-bind@^1.1.2:
   version "1.1.2"
   resolved "https://registry.yarnpkg.com/function-bind/-/function-bind-1.1.2.tgz#2c02d864d97f3ea6c8830c464cbd11ab6eab7a1c"
@@ -2838,12 +2816,6 @@ has-tostringtag@^1.0.2:
   dependencies:
     has-symbols "^1.0.3"
 
-has@^1.0.3:
-  version "1.0.3"
-  resolved "https://registry.npmjs.org/has/-/has-1.0.3.tgz"
-  dependencies:
-    function-bind "^1.1.1"
-
 hashery@^1.4.0, hashery@^1.5.1:
   version "1.5.1"
   resolved "https://registry.yarnpkg.com/hashery/-/hashery-1.5.1.tgz#4ba82ad54911ac617467870845d57a9fe508a400"
@@ -2872,17 +2844,11 @@ hookified@^2.1.1:
   version "2.2.0"
   resolved "https://registry.yarnpkg.com/hookified/-/hookified-2.2.0.tgz#1d024ac1668973dd5bcc4a96ab9ccdb7639ef8d4"
 
-hosted-git-info@^10.1.0, hosted-git-info@^10.1.1:
+hosted-git-info@^10.0.0, hosted-git-info@^10.1.0, hosted-git-info@^10.1.1:
   version "10.1.1"
   resolved "https://registry.yarnpkg.com/hosted-git-info/-/hosted-git-info-10.1.1.tgz#50d93ed3ab3b81002122814cd56d5595f550d32c"
   dependencies:
     lru-cache "^11.1.0"
-
-hosted-git-info@^7.0.0:
-  version "7.0.1"
-  resolved "https://registry.yarnpkg.com/hosted-git-info/-/hosted-git-info-7.0.1.tgz#9985fcb2700467fecf7f33a4d4874e30680b5322"
-  dependencies:
-    lru-cache "^10.0.1"
 
 hosted-git-info@^9.0.0:
   version "9.0.2"
@@ -2905,13 +2871,6 @@ http-cache-semantics@^4.1.1:
   version "4.1.1"
   resolved "https://registry.yarnpkg.com/http-cache-semantics/-/http-cache-semantics-4.1.1.tgz#abe02fcb2985460bf0323be664436ec3476a6d5a"
 
-http-proxy-agent@^7.0.0:
-  version "7.0.0"
-  resolved "https://registry.yarnpkg.com/http-proxy-agent/-/http-proxy-agent-7.0.0.tgz#e9096c5afd071a3fce56e6252bb321583c124673"
-  dependencies:
-    agent-base "^7.1.0"
-    debug "^4.3.4"
-
 http-proxy-agent@^9.0.0:
   version "9.1.0"
   resolved "https://registry.yarnpkg.com/http-proxy-agent/-/http-proxy-agent-9.1.0.tgz#fd8b39dcb58ac8046139e5f4ea80de78e8beaf7b"
@@ -2919,13 +2878,6 @@ http-proxy-agent@^9.0.0:
     agent-base "9.0.0"
     debug "^4.3.4"
     proxy-agent-negotiate "1.1.0"
-
-https-proxy-agent@^7.0.0:
-  version "7.0.0"
-  resolved "https://registry.yarnpkg.com/https-proxy-agent/-/https-proxy-agent-7.0.0.tgz#75cb70d04811685667183b31ab158d006750418a"
-  dependencies:
-    agent-base "^7.0.2"
-    debug "4"
 
 https-proxy-agent@^7.0.5:
   version "7.0.6"
@@ -3003,10 +2955,6 @@ indent-string@^5.0.0:
   version "5.0.0"
   resolved "https://registry.npmjs.org/indent-string/-/indent-string-5.0.0.tgz"
 
-index-to-position@^0.1.0:
-  version "0.1.0"
-  resolved "https://registry.yarnpkg.com/index-to-position/-/index-to-position-0.1.0.tgz#9723e10d73190ab5f176d128703112d1d1ee6a3e"
-
 index-to-position@^1.1.0:
   version "1.2.0"
   resolved "https://registry.yarnpkg.com/index-to-position/-/index-to-position-1.2.0.tgz#c800eb34dacf4dbf96b9b06c7eb78d5f704138b4"
@@ -3070,12 +3018,6 @@ is-cidr@^7.0.0:
   resolved "https://registry.yarnpkg.com/is-cidr/-/is-cidr-7.0.3.tgz#4a55c71c0728380702896b87676ad7583e12ac71"
   dependencies:
     cidr-regex "^7.1.1"
-
-is-core-module@^2.8.1:
-  version "2.10.0"
-  resolved "https://registry.npmjs.org/is-core-module/-/is-core-module-2.10.0.tgz"
-  dependencies:
-    has "^1.0.3"
 
 is-docker@^3.0.0:
   version "3.0.0"
@@ -3218,10 +3160,6 @@ jsesc@~3.1.0:
 json-parse-better-errors@^1.0.1:
   version "1.0.2"
   resolved "https://registry.npmjs.org/json-parse-better-errors/-/json-parse-better-errors-1.0.2.tgz"
-
-json-parse-even-better-errors@^3.0.0:
-  version "3.0.0"
-  resolved "https://registry.yarnpkg.com/json-parse-even-better-errors/-/json-parse-even-better-errors-3.0.0.tgz#2cb2ee33069a78870a0c7e3da560026b89669cf7"
 
 json-parse-even-better-errors@^6.0.0:
   version "6.0.0"
@@ -3443,10 +3381,6 @@ log-symbols@^7.0.1:
 longest-streak@^3.0.0:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/longest-streak/-/longest-streak-3.1.0.tgz#62fa67cd958742a1574af9f39866364102d90cd4"
-
-lru-cache@^10.0.1:
-  version "10.0.1"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-10.0.1.tgz#0a3be479df549cca0e5d693ac402ff19537a6b7a"
 
 lru-cache@^11.0.0, lru-cache@^11.1.0, lru-cache@^11.2.1:
   version "11.2.2"
@@ -4160,15 +4094,6 @@ nopt@^8.0.0:
   dependencies:
     abbrev "^3.0.0"
 
-normalize-package-data@^6.0.0:
-  version "6.0.0"
-  resolved "https://registry.yarnpkg.com/normalize-package-data/-/normalize-package-data-6.0.0.tgz#68a96b3c11edd462af7189c837b6b1064a484196"
-  dependencies:
-    hosted-git-info "^7.0.0"
-    is-core-module "^2.8.1"
-    semver "^7.3.5"
-    validate-npm-package-license "^3.0.4"
-
 normalize-package-data@^8.0.0:
   version "8.0.0"
   resolved "https://registry.yarnpkg.com/normalize-package-data/-/normalize-package-data-8.0.0.tgz#bdce7ff2d6ba891b853e179e45a5337766e304a7"
@@ -4478,15 +4403,6 @@ parse-json@^4.0.0:
     error-ex "^1.3.1"
     json-parse-better-errors "^1.0.1"
 
-parse-json@^8.0.0:
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/parse-json/-/parse-json-8.0.0.tgz#ad386a5990556791736cab443042ca234cdfbba9"
-  dependencies:
-    "@babel/code-frame" "^7.22.13"
-    index-to-position "^0.1.0"
-    json-parse-even-better-errors "^3.0.0"
-    type-fest "^4.6.0"
-
 parse-json@^8.3.0:
   version "8.3.0"
   resolved "https://registry.yarnpkg.com/parse-json/-/parse-json-8.3.0.tgz#88a195a2157025139a2317a4f2f9252b61304ed5"
@@ -4704,14 +4620,6 @@ read-cmd-shim@^7.0.0:
   version "7.0.1"
   resolved "https://registry.yarnpkg.com/read-cmd-shim/-/read-cmd-shim-7.0.1.tgz#7043a9fc428173e91a50af57e84a87045382c106"
 
-read-package-up@^11.0.0:
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/read-package-up/-/read-package-up-11.0.0.tgz#71fb879fdaac0e16891e6e666df22de24a48d5ba"
-  dependencies:
-    find-up-simple "^1.0.0"
-    read-pkg "^9.0.0"
-    type-fest "^4.6.0"
-
 read-package-up@^12.0.0:
   version "12.0.0"
   resolved "https://registry.yarnpkg.com/read-package-up/-/read-package-up-12.0.0.tgz#7ae889586f397b7a291ca59ce08caf7e9f68a61c"
@@ -4729,15 +4637,6 @@ read-pkg@^10.0.0:
     parse-json "^8.3.0"
     type-fest "^5.2.0"
     unicorn-magic "^0.3.0"
-
-read-pkg@^9.0.0:
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/read-pkg/-/read-pkg-9.0.0.tgz#c8ea8e7405c4cfa2f990515a61207cb85f5258cd"
-  dependencies:
-    "@types/normalize-package-data" "^2.4.3"
-    normalize-package-data "^6.0.0"
-    parse-json "^8.0.0"
-    type-fest "^4.6.0"
 
 read@^6.0.0:
   version "6.0.0"
@@ -4835,14 +4734,14 @@ scslre@^0.3.0:
     regexp-ast-analysis "^0.7.0"
 
 semantic-release@^26.0.1:
-  version "26.0.1"
-  resolved "https://registry.yarnpkg.com/semantic-release/-/semantic-release-26.0.1.tgz#82db4ff59119af64e90aa5bf1ff05a82277ec874"
+  version "26.0.3"
+  resolved "https://registry.yarnpkg.com/semantic-release/-/semantic-release-26.0.3.tgz#29472af4d9838a5bae2d78c507b6d291211d167d"
   dependencies:
-    "@semantic-release/commit-analyzer" "^14.0.0-beta.4"
-    "@semantic-release/core" "^1.0.0-beta.13"
-    "@semantic-release/github" "^12.0.0"
-    "@semantic-release/npm" "^14.0.0-beta.2"
-    "@semantic-release/release-notes-generator" "^15.0.0-beta.3"
+    "@semantic-release/commit-analyzer" "^14.0.0"
+    "@semantic-release/core" "^1.0.0"
+    "@semantic-release/github" "^13.0.0"
+    "@semantic-release/npm" "^14.0.0"
+    "@semantic-release/release-notes-generator" "^15.0.0"
     debug "^4.0.0"
     execa "^10.0.0"
     find-versions "^6.0.0"
@@ -5341,7 +5240,7 @@ type-fest@^2.12.2:
   version "2.19.0"
   resolved "https://registry.npmjs.org/type-fest/-/type-fest-2.19.0.tgz"
 
-type-fest@^4.39.1, type-fest@^4.6.0:
+type-fest@^4.39.1:
   version "4.41.0"
   resolved "https://registry.yarnpkg.com/type-fest/-/type-fest-4.41.0.tgz#6ae1c8e5731273c2bf1f58ad39cbae2c91a46c58"
 
@@ -5371,6 +5270,10 @@ undici-types@~8.9.0:
 undici@^6.23.0:
   version "6.29.1"
   resolved "https://registry.yarnpkg.com/undici/-/undici-6.29.1.tgz#a3317c5df0236e0633727d9a7bd4f7ed195d8575"
+
+undici@^8.0.0:
+  version "8.14.1"
+  resolved "https://registry.yarnpkg.com/undici/-/undici-8.14.1.tgz#3f89641da088c09a0dc64d1b92b27b6fc9b55fd9"
 
 undici@^8.4.1:
   version "8.12.4"
